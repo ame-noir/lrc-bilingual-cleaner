@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lrc-bilingual-cleaner"
+version = "0.1.0"
+description = "Strip timestamps from Chinese translation lines in bilingual .lrc lyric files"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["lrc", "lyrics", "bilingual", "neriplayer"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.scripts]
+lrc-clean = "lrc_bilingual_cleaner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ame-noir/lrc-bilingual-cleaner"
+
+[tool.setuptools.packages.find]
+where = ["src"]
